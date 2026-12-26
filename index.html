@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bangla Voice Clone Ready Maker</title>
+<meta name="description" content="Voice file dao. Clone bananor ready file nao. Sob browser ei hoy, file baire jay na.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <h1>Bangla Voice<br>Clone Ready</h1>
+    <p class="sub">Voice file dao. Ready file nao.<br>File phone er baire jay na.</p>
+  </header>
+
+  <label class="big-btn" for="file">Voice file dao</label>
+  <input id="file" type="file" accept="audio/*,.wav,.mp3,.m4a,.ogg,.webm,.flac" hidden>
+
+  <p class="label">Emotion</p>
+  <div class="chips">
+    <button type="button" class="chip on" data-emotion="normal">Normal</button>
+    <button type="button" class="chip" data-emotion="happy">Happy</button>
+    <button type="button" class="chip" data-emotion="sad">Sad</button>
+    <button type="button" class="chip" data-emotion="whisper">Whisper</button>
+    <button type="button" class="chip" data-emotion="laugh">Laugh</button>
+  </div>
+  <input id="tagText" type="text" placeholder="Tag likhte paro: &lt;happy&gt; ami bhalo asi" autocomplete="off">
+
+  <p id="status" class="status">Clean voice dile result bhalo hobe. 3 theke 10 second best.</p>
+
+  <section id="scoreBox" hidden>
+    <div class="score-row">
+      <div class="score"><span id="score">0</span><small>/100</small></div>
+      <div id="stats" class="stats"></div>
+    </div>
+    <ul id="reasons" class="reasons"></ul>
+  </section>
+
+  <div id="playerWrap" hidden>
+    <p class="label">Ready voice shuno</p>
+    <audio id="player" controls></audio>
+  </div>
+
+  <button id="download" class="big-btn download" type="button" disabled>Ready file download</button>
+  <p class="foot">1 ta zip paba: ready.wav + report.json<br>1 ta mixed engine. Alada model file na.</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
